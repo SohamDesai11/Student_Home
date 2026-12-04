@@ -18,7 +18,6 @@ yarn-debug.log*
 
 # Local editor and OS files
 .claude/
-.figma/
 .vscode/
 .idea/
 .DS_Store

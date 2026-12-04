@@ -1,0 +1,10 @@
+{
+  "description": "A student portal for Seneca Polytechnic students to find campus services, check tuition balances, and request official transcripts with clear status updates.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
